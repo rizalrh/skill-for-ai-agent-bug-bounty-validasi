@@ -1,4 +1,4 @@
-# Bug Bounty Skill — Anjeli
+# Skill for AI Agent — Bug Bounty Validasi
 
 Skill bug bounty berbahasa Indonesia dengan terminologi pemrograman/keamanan baku, dibuat untuk AI agent dan hunter pemula. Fokusnya: validasi ketat, jangan asal claim finding atau project.
 
@@ -22,8 +22,18 @@ Skill bug bounty berbahasa Indonesia dengan terminologi pemrograman/keamanan bak
 
 Baca berurutan: gate → hunt → satu pendamping sesuai target. Salin folder skill ke direktori skill agent kamu, atau pakai file SKILL.md sebagai instruksi sistem/prompt.
 
+## Sumber
+
+- gate-validasi
+- PROMPT-AGENT-OFENSIF-UCELX v3
+- SISTEM
+- bounty-web2-60hari
+- mdpsec
+- Claude-BugHunter
+- Anjeli/Rizal RH
+
 ## Atribusi
 
-Metodologi digabung dan ditulis ulang dari beberapa sumber publik dan pengalaman hunt sendiri, termasuk mdpsec/bug-bounty-hunting-prompts (MIT) dan Claude-BugHunter (CC BY 4.0). Lisensi repo ini MIT, lihat LICENSE.
+Metodologi digabung dan ditulis ulang dari beberapa sumber publik dan pengalaman hunt sendiri, termasuk gate-validasi, PROMPT-AGENT-OFENSIF-UCELX v3, SISTEM, bounty-web2-60hari, mdpsec/bug-bounty-hunting-prompts (MIT), dan Claude-BugHunter (CC BY 4.0). Lisensi repo ini MIT, lihat LICENSE.
 
 Dibuat oleh Rizal RH (@rizalrh) bersama Anjeli.
