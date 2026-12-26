@@ -79,6 +79,15 @@ bisa dilihat, diulang, dan diubah sebelum diteruskan. Itu inti hunt web.
   backup/debug, API lama (v1), endpoint mobile.
 - Recon hanya in-scope: subdomain, fingerprint, endpoint discovery, JS analysis,
   dorking — sesuai aturan program, bukan default tool.
+- Fresh-program heuristic (dari riset bounty-web2-60hari, 22 Des 2026): program
+  self-hosted kecil berumur <60 hari cenderung belum padat duplicate. Sumber
+  discovery: tracker publik (bugbounty.fyi, keiko-radar), halaman program resmi,
+  Wayback Machine, RDAP. Nilai bukti umur bergradasi: tanggal efektif/publish
+  resmi = bukti kuat; first archive capture dan security.txt Expires−1 tahun =
+  petunjuk lemah, bukan bukti. Daftar target hasil riset bersifat snapshot
+  bertanggal — re-verify gate, reward cash vs credit/voucher, dan status program
+  (program bisa tutup, mis. Hookdeck tutup 18 Des 2026) sebelum claim project
+  layak; tracker publik berarti duplicate risk belum terukur.
 
 ## 5. Policy & duplicate verification
 
